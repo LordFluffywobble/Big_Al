@@ -14,10 +14,10 @@ class Program
         {
             tString = "";
 
-            for (int i   = 8; i  > row;     i--)          { tString += " ";                }  
-                                                            tString += "#"; 
-            for (int j   = 0; j <= row * 2; j++)          { tString += " ";                }  
-            if  (row    == 4                   )          { tString  = "    ##########";   }
+            for (int i = 8; i > row; i--)               { tString += " ";                }  
+                                                          tString += "#"; 
+            for (int j = 0; j <= row * 2; j++)          { tString += " ";                }  
+            if  (row  == 4)                             { tString  = "    ##########";   }
            
             row++;
             Console.WriteLine(tString + "#");
